@@ -1,69 +1,93 @@
 <div align="center">
 
-# ⚡ AI Data Analyst Pro
-### Executive BI, ML Time-Series Forecasting & Conversational AI Analytics Suite
+<!-- Header -->
+<h1>⚡ AI Data Analyst Pro</h1>
+<p><strong>Executive BI, ML Time-Series Forecasting & Conversational AI Analytics Suite</strong></p>
 
-[![Python](https://img.shields.io/badge/Python-3.10%2B-3776AB?style=for-the-badge&logo=python&logoColor=white)](https://www.python.org/)
-[![Streamlit](https://img.shields.io/badge/Streamlit-1.35%2B-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)](https://streamlit.io/)
-[![Google Gemini](https://img.shields.io/badge/Google%20Gemini-3.x%20Powered-4285F4?style=for-the-badge&logo=google&logoColor=white)](https://ai.google.dev/)
-[![scikit-learn](https://img.shields.io/badge/scikit--learn-ML%20Forecasting-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white)](https://scikit-learn.org/)
-[![Plotly](https://img.shields.io/badge/Plotly-Interactive%20Charts-3F4F75?style=for-the-badge&logo=plotly&logoColor=white)](https://plotly.com/)
+<p>
+  <a href="https://www.python.org/"><img src="https://img.shields.io/badge/Python-3.10%2B-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python"></a>
+  <a href="https://streamlit.io/"><img src="https://img.shields.io/badge/Streamlit-1.35%2B-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white" alt="Streamlit"></a>
+  <a href="https://ai.google.dev/"><img src="https://img.shields.io/badge/Google%20Gemini-3.x%20Powered-4285F4?style=for-the-badge&logo=google&logoColor=white" alt="Gemini AI"></a>
+  <a href="https://scikit-learn.org/"><img src="https://img.shields.io/badge/scikit--learn-Forecasting-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white" alt="scikit-learn"></a>
+  <a href="https://plotly.com/"><img src="https://img.shields.io/badge/Plotly-Interactive-3F4F75?style=for-the-badge&logo=plotly&logoColor=white" alt="Plotly"></a>
+</p>
 
-*An end-to-end, SaaS-grade data analytics workspace featuring automated data governance, exploratory profiling, machine learning forecasting, financial scenario simulation, and resilient Gemini-powered insights — all in one cohesive studio.*
+<p>
+  <a href="#-core-modules">Modules</a> •
+  <a href="#-architecture--stack">Architecture</a> •
+  <a href="#-quick-start">Quick Start</a> •
+  <a href="#-author">Author</a>
+</p>
+
+---
+
+*A SaaS-grade, end-to-end analytics workspace unifying automated data governance, exploratory profiling, machine learning forecasting, financial scenario modeling, and resilient Gemini-powered insights.*
 
 </div>
 
----
+<br/>
 
-## ✨ Key Features
+## 🧭 Core Modules
 
-### 1. 🧹 Data Studio (Automated Governance & Cleaning)
-* **One-Click Auto-Clean Pipeline:** Instant header normalization, duplicate removal, missing value handling, and text trimming.
-* **Live Data Health Score:** Real-time quality scoring (`Total Rows`, `Columns`, `Missing Values`, `Duplicate Rows`, `Health Score`).
-* **Audit Log & Rollback:** Tracks every transformation step in the sidebar and allows one-click restoration of the original dataset.
-* **Flexible Input:** Upload any **CSV, XLSX, or XLS** file (up to 200MB), or launch instantly with the built-in 18-month synthetic multi-region sales dataset.
+| Module | Purpose | Key Capabilities |
+| :--- | :--- | :--- |
+| **🧹 Data Studio** | Automated Governance | One-click cleaning pipeline, header normalization, duplicate removal, live **Health Score**, **Audit Log**, and one-click rollback. |
+| **📊 Auto-EDA Suite** | Exploratory Profiling | Instant schema audit, statistical summaries, distributions, time trends, and correlation heatmaps. |
+| **📈 Forecasting Studio** | ML & Statistical Forecasting | Dual engines (**Holt-Winters** & **Random Forest**), holdout validation (**MAE / RMSE / MAPE**), and **95% uncertainty bands**. |
+| **🧮 What-If Simulator** | Decision Support | Real-time sliders for revenue growth, cost reduction, and baseline net margin to model **Gross Total** vs **Net Return**. |
+| **🤖 AI Analyst** | Conversational BI | **One-Click Executive Strategy Report** and bilingual **Text-to-Chart** (English & Arabic) powered by **Gemini 3.x**. |
 
-### 2. 📊 Auto-EDA Suite (Exploratory Data Analysis)
-* Instant schema audit and statistical summaries.
-* Interactive **Plotly** visualizations for distributions, time trends, categorical breakdowns, and correlation heatmaps styled for the Dark Navy & Gold workspace.
+<br/>
 
-### 3. 📈 Forecasting Studio (ML & Statistical Models)
-* Dual forecasting engines with automatic duplicate-date aggregation and gap handling:
-  * **Holt-Winters Exponential Smoothing (`statsmodels`):** Captures trend and seasonality.
-  * **Random Forest Regressor (`scikit-learn`):** Leak-free lag engineering for robust time-series predictions.
-* **Holdout Validation:** Automatic train/test split with **MAE**, **RMSE**, and **MAPE** metrics.
-* **Interactive Visualization:** Plots historical actuals, holdout backtest, future forecast horizon, and **95% uncertainty bands**.
+## 🔮 Forecasting & AI Resilience
 
-### 4. 🧮 What-If Financial Decision Simulator
-* Real-time scenario modeling without modifying underlying data.
-* Adjust **Revenue/Volume Growth (%)**, **Cost Reduction/Margin Efficiency (%)**, and **Baseline Net Margin (%)** sliders to compare **Current vs. Projected Gross Total & Net Return**.
+<details>
+<summary><b>📌 Click to expand: Time-Series Forecasting Engines</b></summary>
+<br/>
 
-### 5. 🤖 AI Analyst (Gemini 3.x & BYOK Architecture)
-* **One-Click Executive Strategy Report:** Synthesizes statistics, risks, anomalies, and prioritized business recommendations.
-* **Conversational Text-to-Chart:** Ask questions in **English or Arabic** and receive executive takeaways paired with interactive charts.
-* **Resilient Multi-Model Fallback:** Configured with active **Gemini 3.x** models (`gemini-3.5-flash-lite`, `gemini-3.1-flash-lite`, `gemini-3.5-flash`, `gemini-3.8-flash`) with explicit error classification.
-* **Bring Your Own Key (BYOK):** Seamless support for user-supplied Gemini API keys via the sidebar, plus secure host secret fallback.
+* **Holt-Winters Exponential Smoothing (`statsmodels`):** Statistical model optimized for capturing trend and seasonality across weekly/monthly series.
+* **Random Forest Regressor (`scikit-learn`):** Leak-free lag engineering for robust, stable forecasts that resist edge-period anomalies.
+* **Automated Holdout Validation:** Automatically splits historical data into train/test sets to report transparent **MAE**, **RMSE**, and **MAPE** metrics alongside interactive Plotly confidence bands.
 
----
+</details>
 
-## 🎨 UI/UX Design
-* Custom **Dark Navy & Gold** executive dashboard aesthetic.
-* Clean SaaS layout with persistent sidebar controls, status badges (`Dataset Loaded`, `AI Mode: Gemini Ready`), and audit logging.
+<details>
+<summary><b>🛡️ Click to expand: Gemini 3.x Multi-Model Fallback & BYOK</b></summary>
+<br/>
 
----
+* **Active Model Fallback Chain:** Automatically routes through active **Gemini 3.x** models (`gemini-3.5-flash-lite` → `gemini-3.1-flash-lite` → `gemini-3.5-flash` → `gemini-3.8-flash`) for maximum uptime.
+* **Explicit Error Classification:** Clean handling for `404 NOT_FOUND` deprecations, rate limits, and authentication issues — zero raw stack traces exposed to users.
+* **Bring Your Own Key (BYOK):** Users can securely supply their own Gemini API key directly from the sidebar, with optional host secret fallback via `.streamlit/secrets.toml`.
 
-## 🛠️ Tech Stack
-* **Frontend & App Framework:** Streamlit
-* **Data Manipulation & Stats:** Python, Pandas, NumPy, Statsmodels
-* **Machine Learning:** scikit-learn (`RandomForestRegressor`)
-* **Visualization:** Plotly
-* **Generative AI:** Google GenAI SDK (`google-genai>=1.0.0`)
+</details>
 
----
+<br/>
 
-## 🚀 Run Locally
+## 🏗️ Architecture & Stack
 
-1. **Clone the repository**
-   ```bash
-   git clone [https://github.com/MohamedGomaa11111/ai-data-analyst-pro.git](https://github.com/MohamedGomaa11111/ai-data-analyst-pro.git)
-   cd ai-data-analyst-pro
+| Layer | Technologies |
+| :--- | :--- |
+| **UI & Theme** | Streamlit · Custom **Dark Navy & Gold** Executive CSS |
+| **Data Engineering** | Python · Pandas · NumPy |
+| **Forecasting & Stats** | Statsmodels (`ExponentialSmoothing`) · scikit-learn (`RandomForestRegressor`) |
+| **Visualization** | Plotly Express & Graph Objects |
+| **Generative AI** | Google GenAI SDK (`google-genai>=1.0.0`) |
+
+<br/>
+
+## 🚀 Quick Start
+
+```bash
+# 1. Clone the repository
+git clone [https://github.com/MohamedGomaa11111/ai-data-analyst-pro.git](https://github.com/MohamedGomaa11111/ai-data-analyst-pro.git)
+cd ai-data-analyst-pro
+
+# 2. Install dependencies
+pip install -r requirements.txt
+
+# 3. (Optional) Configure your Gemini API key securely
+mkdir .streamlit
+echo 'GEMINI_API_KEY = "YOUR_API_KEY"' > .streamlit/secrets.toml
+
+# 4. Run the application
+streamlit run app.py
